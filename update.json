@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "CustomerRecords-1.1.0.apk",
-  "date": "2026-11-11",
-  "notes": "• 손님 메모: 알레르기 같은 내용을 적어 두면 등록할 때 보여 줍니다\n• 지난번과 같게 채우기, 삭제 되돌리기\n• 뜸해진 손님 모아 보기, 연 단위 매출\n• 화면과 아이콘을 새로 그렸습니다"
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "CustomerRecords-1.2.0.apk",
+  "date": "2026-11-26",
+  "notes": "• 이름을 초성으로 찾을 수 있습니다 (ㄱㅁㅈ, 김ㅁ, 김민ㅈ 모두 김민지)\n• 기록 등록에서 이름을 치면 맞는 손님이 아래에 뜹니다"
 }
